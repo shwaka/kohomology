@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796370339239,
+  "lastUpdate": 1796371466494,
   "repoUrl": "https://github.com/shwaka/kohomology",
   "entries": {
     "Benchmark": [
@@ -14158,6 +14158,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "inputJson",
             "value": 2.079,
+            "unit": "s/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "shun.wakatsuki@gmail.com",
+            "name": "Shun Wakatsuki",
+            "username": "shwaka"
+          },
+          "committer": {
+            "email": "shun.wakatsuki@gmail.com",
+            "name": "Shun Wakatsuki",
+            "username": "shwaka"
+          },
+          "distinct": true,
+          "id": "00b8eb7f32b6d110ba9646abaa2e169edab5dc0b",
+          "message": "fix(website): use useBaseUrl (instead of full URL) in webapp/docs/intro.mdx",
+          "timestamp": "2026-12-04T16:53:00+09:00",
+          "tree_id": "9a9d678f02d0fc44e54e40d38ad59f17a5cade40",
+          "url": "https://github.com/shwaka/kohomology/commit/00b8eb7f32b6d110ba9646abaa2e169edab5dc0b"
+        },
+        "date": 1796371465870,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "renderCalculator",
+            "value": 0.556,
+            "unit": "s/op"
+          },
+          {
+            "name": "inputJson",
+            "value": 1.333,
             "unit": "s/op"
           }
         ]

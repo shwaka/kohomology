@@ -6,12 +6,14 @@
 import rehypeKatex from "rehype-katex"
 import remarkMath from "remark-math"
 
+const isRootPath = process.env.SITE_PATH_MODE === "root"
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: "Kohomology",
   tagline: "Cohomology calculator for Sullivan algebras",
-  url: "https://shwaka.github.io",
-  baseUrl: "/kohomology/", // ends with "/" (see https://docusaurus.io/docs/api/docusaurus-config#baseurl)
+  url: isRootPath ? "https://kohomology.shwaka.net" : "https://shwaka.github.io",
+  baseUrl: isRootPath ? "/" : "/kohomology/",
   onBrokenLinks: "throw",
   onBrokenMarkdownLinks: "warn",
   favicon: "img/favicon.svg",

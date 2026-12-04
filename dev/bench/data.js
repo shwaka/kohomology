@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796371466494,
+  "lastUpdate": 1796372341959,
   "repoUrl": "https://github.com/shwaka/kohomology",
   "entries": {
     "Benchmark": [
@@ -14192,6 +14192,40 @@ window.BENCHMARK_DATA = {
           {
             "name": "inputJson",
             "value": 1.333,
+            "unit": "s/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "shun.wakatsuki@gmail.com",
+            "name": "Shun Wakatsuki",
+            "username": "shwaka"
+          },
+          "committer": {
+            "email": "shun.wakatsuki@gmail.com",
+            "name": "Shun Wakatsuki",
+            "username": "shwaka"
+          },
+          "distinct": true,
+          "id": "df56a62219d51bd39c46b3d5aa7138dab65198a9",
+          "message": "build(website): also publish to Cloudflare Pages",
+          "timestamp": "2026-12-04T17:13:04+09:00",
+          "tree_id": "c2fc9567cc87aca70a2a3fc4d22ed94a50a6678d",
+          "url": "https://github.com/shwaka/kohomology/commit/df56a62219d51bd39c46b3d5aa7138dab65198a9"
+        },
+        "date": 1796372339515,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "renderCalculator",
+            "value": 0.861,
+            "unit": "s/op"
+          },
+          {
+            "name": "inputJson",
+            "value": 2.179,
             "unit": "s/op"
           }
         ]

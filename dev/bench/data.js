@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1784552711481,
+  "lastUpdate": 1796370339239,
   "repoUrl": "https://github.com/shwaka/kohomology",
   "entries": {
     "Benchmark": [
@@ -14126,6 +14126,38 @@ window.BENCHMARK_DATA = {
           {
             "name": "inputJson",
             "value": 2.286,
+            "unit": "s/op"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "Shun Wakatsuki",
+            "username": "shwaka",
+            "email": "shun.wakatsuki@gmail.com"
+          },
+          "committer": {
+            "name": "Shun Wakatsuki",
+            "username": "shwaka",
+            "email": "shun.wakatsuki@gmail.com"
+          },
+          "id": "e08ce92bb8b7aaef9a33e9be0fc486c047ac55a9",
+          "message": "refactor(misc): do not draw lines in plot-operation-measurements.py",
+          "timestamp": "2026-07-20T13:04:49Z",
+          "url": "https://github.com/shwaka/kohomology/commit/e08ce92bb8b7aaef9a33e9be0fc486c047ac55a9"
+        },
+        "date": 1796370337987,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "renderCalculator",
+            "value": 0.799,
+            "unit": "s/op"
+          },
+          {
+            "name": "inputJson",
+            "value": 2.079,
             "unit": "s/op"
           }
         ]

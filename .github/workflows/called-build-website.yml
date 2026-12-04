@@ -11,6 +11,11 @@ on:
         required: true
         type: string
         description: the cache key for kohomology/build/dokka/html
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: true
+      CLOUDFLARE_ACCOUNT_ID:
+        required: true
 
 jobs:
   main:
@@ -48,11 +53,26 @@ jobs:
       #   # This requires benchmark-data
       #   run: npm run tsc
       #   working-directory: website
-      - name: Build site
-        run: npm run build
+      - name: Build for GitHub Pages
+        run: npm run build:subpath
         working-directory: website/webapp
-      - name: Upload
+      - name: Build for Cloudflare Pages
+        run: npm run build:root -- --out-dir build-cloudflare
+        working-directory: website/webapp
+      - name: Check Dokka output
+        run: |
+          test -f website/webapp/build/dokka/index.html
+          test -f website/webapp/build-cloudflare/dokka/index.html
+      - name: Publish to GitHub Pages
+        if: github.ref == 'refs/heads/main'
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: website/webapp/build
+      - name: Publish to Cloudflare Pages
+        if: github.ref == 'refs/heads/main'
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy website/webapp/build-cloudflare --project-name=kohomology --branch=main
